@@ -8,134 +8,173 @@
   <title>Account Deletion | HYFUNC</title>
 
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+        :root {
+            --bg: #101010;
+            --card: #191919;
+            --orange: #ff7900;
+            --text: #f2f2f2;
+            --muted: #b5b5b5;
+            --border: #303030;
+        }
 
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f5f6f8;
-      color: #252525;
-      line-height: 1.7;
-    }
+        * {
+            box-sizing: border-box;
+        }
 
-    header {
-      background: #151515;
-      color: white;
-      padding: 35px 20px;
-      text-align: center;
-    }
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
 
-    header h1 {
-      font-size: 34px;
-      letter-spacing: 2px;
-      margin-bottom: 5px;
-    }
+        header {
+            text-align: center;
+            padding: 42px 20px 30px;
+            border-bottom: 1px solid var(--border);
+        }
 
-    header h1 span {
-      color: #ff7a18;
-    }
+        .brand {
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: var(--orange);
+            margin: 0;
+        }
 
-    header p {
-      color: #cccccc;
-      font-size: 14px;
-    }
+        .tagline {
+            color: var(--muted);
+            font-size: 13px;
+            letter-spacing: 1px;
+            margin-top: 5px;
+        }
 
-    .container {
-      max-width: 850px;
-      margin: 35px auto;
-      padding: 35px;
-      background: white;
-      border-radius: 10px;
-      box-shadow: 0 3px 15px rgba(0,0,0,0.06);
-    }
+        .page-title {
+            margin-top: 28px;
+            font-size: 27px;
+            color: var(--text);
+        }
 
-    h2 {
-      color: #222;
-      font-size: 21px;
-      margin: 28px 0 12px;
-    }
+        .updated {
+            color: var(--muted);
+            font-size: 13px;
+        }
 
-    h2:first-child {
-      margin-top: 0;
-    }
+        main {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 35px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
 
-    p {
-      margin-bottom: 14px;
-    }
+        h2 {
+            color: var(--orange);
+            font-size: 19px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
 
-    ul, ol {
-      margin: 10px 0 18px 25px;
-    }
+        h3 {
+            font-size: 16px;
+            margin-top: 20px;
+            color: var(--text);
+        }
 
-    li {
-      margin-bottom: 9px;
-    }
+        p, li {
+            color: #d2d2d2;
+            font-size: 14px;
+        }
 
-    .highlight {
-      background: #fff5eb;
-      border-left: 4px solid #ff7a18;
-      padding: 18px;
-      margin: 20px 0;
-      border-radius: 5px;
-    }
+        ul {
+            padding-left: 23px;
+        }
 
-    .email-button {
-      display: inline-block;
-      background: #ff7a18;
-      color: white;
-      text-decoration: none;
-      padding: 12px 24px;
-      border-radius: 6px;
-      font-weight: bold;
-      margin: 10px 0 15px;
-    }
+        li {
+            margin-bottom: 7px;
+        }
 
-    .email-button:hover {
-      background: #e9680b;
-    }
+        a {
+            color: var(--orange);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
 
-    a {
-      color: #e9680b;
-      word-break: break-word;
-    }
+        a:hover {
+            text-decoration: underline;
+        }
 
-    .note {
-      font-size: 14px;
-      color: #555;
-    }
+        .details {
+            background: #222;
+            border-left: 3px solid var(--orange);
+            padding: 18px;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
 
-    footer {
-      text-align: center;
-      padding: 25px 15px;
-      color: #777;
-      font-size: 13px;
-    }
+        .details p {
+            margin: 5px 0;
+        }
 
-    @media (max-width: 600px) {
-      .container {
-        margin: 15px;
-        padding: 22px;
-      }
+        footer {
+            text-align: center;
+            padding: 25px 15px 35px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
 
-      header h1 {
-        font-size: 28px;
-      }
-    }
-  </style>
+        .footer-links {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            margin: 0 10px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding-top: 30px;
+            }
+
+            .brand {
+                font-size: 27px;
+            }
+
+            .page-title {
+                font-size: 23px;
+            }
+
+            main {
+                margin: 18px 12px;
+                padding: 20px 17px;
+            }
+
+            h2 {
+                font-size: 17px;
+            }
+        }
+    
+        ol { padding-left: 23px; }
+        main h2:first-child { margin-top: 0; }
+        .highlight { background: #222; border-left: 3px solid var(--orange); padding: 18px; margin: 20px 0; border-radius: 5px; }
+        .email-button { display: inline-block; background: var(--orange); color: #101010; font-weight: bold; padding: 12px 24px; border-radius: 6px; margin: 6px 0; }
+        .note { color: var(--muted); font-size: 13px; }
+    </style>
 </head>
 
 <body>
 
 <header>
-  <h1>HY<span>FUNC</span></h1>
-  <p>Fitness &amp; Performance Lab</p>
-  <p>Account Deletion Request</p>
+  <h1 class="brand">HYFUNC</h1>
+  <div class="tagline">FITNESS &amp; PERFORMANCE LAB</div>
+  <h2 class="page-title">Account Deletion Request</h2>
 </header>
 
-<main class="container">
+<main>
 
   <h2>Delete Your HYFUNC Account</h2>
 
@@ -253,8 +292,12 @@
 </main>
 
 <footer>
-  &copy; 2026 HYFUNC – Fitness &amp; Performance Lab.
-  All rights reserved.
+  <div class="footer-links">
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+    <a href="mailto:HyfuncTraining@gmail.com">Contact Us</a>
+  </div>
+  &copy; 2026 HYFUNC. All rights reserved.
 </footer>
 
 </body>
